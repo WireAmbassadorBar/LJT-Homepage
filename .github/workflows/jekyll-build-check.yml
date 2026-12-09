@@ -29,3 +29,8 @@ jobs:
           JEKYLL_ENV: production
       - name: List built files
         run: find _site -maxdepth 3 -type f | sort | head -100
+      - name: Check live site
+        run: |
+          sleep 20
+          curl -sS -o /tmp/site.html -w "HTTP status: %{http_code}\n" https://wireambassadorbar.github.io/LJT-Homepage/
+          head -40 /tmp/site.html
