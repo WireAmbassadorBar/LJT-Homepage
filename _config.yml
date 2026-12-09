@@ -53,6 +53,8 @@ exclude:
   - package-lock.json
   - README.md
   - LICENSE
+  - AGENTS.md
+  - talkmap
   - talkmap.ipynb
   - talkmap.py
   - talkmap_out.ipynb
@@ -76,6 +78,7 @@ exclude:
   - _pages/year-archive.html
   - _pages/sitemap.md
   - _pages/talkmap.html
+  - _pages/terms.md
 
 collections:
   publications:
